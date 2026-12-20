@@ -1,114 +1,570 @@
 
-# Privacy Policy for Browser Intelligence
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0d0c">
+  <meta name="description" content="Privacy Policy for Browser Intelligence. Learn how the extension accesses, processes, and protects browsing information.">
+  <title>Privacy Policy | Browser Intelligence</title>
 
-**Effective date:** December 20, 2026  
-**Last updated:** December 20, 2026
+  <style>
+    :root {
+      --background: #0b0d0c;
+      --surface: #121713;
+      --surface-light: #19211b;
+      --text: #edf2eb;
+      --muted: #a0aaa0;
+      --accent: #b6f09c;
+      --border: rgba(255,255,255,0.09);
+      --max-width: 1050px;
+    }
 
-## 1. Introduction
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-Browser Intelligence is a browser extension designed to help users understand and manage their browsing activity through analytics, activity insights, tab management, and website usage information.
+    html {
+      scroll-behavior: smooth;
+    }
 
-Your privacy is important to us. Browser Intelligence is designed with a local-first approach. Browsing information is processed and stored locally within your browser and is not transmitted to external servers.
+    body {
+      background:
+        radial-gradient(
+          circle at 80% 0%,
+          rgba(182,240,156,0.08),
+          transparent 35%
+        ),
+        var(--background);
+      color: var(--text);
+      font-family: Inter, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
 
-This Privacy Policy explains what information the extension accesses, how that information is used, and how users can manage it.
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
 
-## 2. Information the Extension Accesses
+    a:hover {
+      text-decoration: underline;
+    }
 
-To provide its functionality, Browser Intelligence may access the following information, depending on the features being used:
+    .container {
+      width: min(90%, var(--max-width));
+      margin: auto;
+    }
 
-- **Browsing history:** To display recent browsing activity and generate browsing insights.
-- **Open tabs:** To identify currently open tabs and support tab management.
-- **Frequently visited websites:** To display commonly visited websites and browsing patterns.
-- **Website activity:** To provide insights into website usage and browsing activity.
-- **Installed extensions:** To display information about installed browser extensions and provide extension-related insights.
-- **Browser activity and idle state:** To distinguish active browsing periods from idle periods where required for activity analytics.
-- **Browser storage:** To save user preferences, settings, and locally generated analytics.
-- **System memory information:** Where used, to support resource-aware functionality within the extension.
+    header {
+      padding: 65px 0 45px;
+      border-bottom: 1px solid var(--border);
+    }
 
-The extension accesses this information only to provide its stated features.
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
 
-## 3. How Information Is Used
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      color: var(--accent);
+      background: rgba(182,240,156,0.09);
+      border: 1px solid rgba(182,240,156,0.25);
+      border-radius: 13px;
+      font-size: 23px;
+    }
 
-Information accessed by Browser Intelligence is used to:
+    .eyebrow {
+      margin-top: 48px;
+      margin-bottom: 12px;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
 
-- Present browsing activity and usage analytics.
-- Display recent browsing history.
-- Identify frequently visited websites.
-- Provide insights into website activity.
-- Display and help manage open browser tabs.
-- Present information about installed browser extensions.
-- Store user preferences and locally generated analytics.
-- Support the extension's background operations and functionality.
+    h1 {
+      font-size: clamp(36px, 6vw, 56px);
+      line-height: 1.15;
+      letter-spacing: -2px;
+    }
 
-Browser Intelligence does not use browsing information for advertising, behavioral advertising, or selling user data.
+    .intro {
+      max-width: 680px;
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 17px;
+    }
 
-## 4. Data Storage and Processing
+    .metadata {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 25px;
+      margin-top: 25px;
+      color: var(--muted);
+      font-size: 13px;
+    }
 
-Browser Intelligence is designed to process browsing information locally within the user's browser.
+    .metadata span::before {
+      content: "•";
+      color: var(--accent);
+      margin-right: 9px;
+    }
 
-Browsing history, tab information, website activity, and analytics generated by the extension are stored locally using browser-provided storage mechanisms where applicable.
+    main {
+      padding: 45px 0 80px;
+    }
 
-**Browser Intelligence does not transmit browsing history, browsing activity, or locally generated analytics to external servers.**
+    .privacy-notice {
+      padding: 20px 22px;
+      margin-bottom: 40px;
+      background: rgba(182,240,156,0.06);
+      border: 1px solid rgba(182,240,156,0.18);
+      border-radius: 14px;
+      color: #d6e5d0;
+    }
 
-The extension does not operate a remote account system for collecting users' browsing information.
+    .privacy-notice strong {
+      color: var(--accent);
+    }
 
-## 5. Data Sharing and Disclosure
+    .layout {
+      display: grid;
+      grid-template-columns: 230px 1fr;
+      gap: 55px;
+      align-items: start;
+    }
 
-Browser Intelligence does not sell, rent, or share users' browsing information with third parties.
+    .navigation {
+      position: sticky;
+      top: 25px;
+      padding: 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
 
-Information accessed by the extension is not provided to advertisers, data brokers, or external analytics services.
+    .navigation h3 {
+      margin-bottom: 15px;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
 
-The extension does not transmit users' browsing activity to external servers.
+    .navigation a {
+      display: block;
+      padding: 6px 0;
+      color: #c1cbc0;
+      font-size: 13px;
+      line-height: 1.5;
+    }
 
-## 6. Data Retention and Deletion
+    .navigation a:hover {
+      color: var(--accent);
+    }
 
-Information stored by Browser Intelligence remains within the user's browser.
+    section {
+      padding-bottom: 32px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+      scroll-margin-top: 30px;
+    }
 
-Users can remove locally stored extension data by using any data-clearing functionality provided by the extension or by removing the extension and clearing its associated browser data through Chrome's settings.
+    h2 {
+      margin-bottom: 16px;
+      font-size: 22px;
+      letter-spacing: -0.5px;
+    }
 
-Browsing history maintained by Chrome itself is governed separately by Chrome's own history and data-management settings.
+    p {
+      margin-bottom: 15px;
+      color: #c3ccc2;
+    }
 
-## 7. Permissions
+    ul {
+      padding-left: 23px;
+      margin: 15px 0;
+      color: #c3ccc2;
+    }
 
-Browser Intelligence requests browser permissions only where needed to provide its functionality.
+    li {
+      margin-bottom: 10px;
+      padding-left: 4px;
+    }
 
-These may include:
+    li strong {
+      color: var(--text);
+    }
 
-- **History:** Access browsing history for activity insights.
-- **Tabs:** Access open-tab information for tab management and analytics.
-- **Top Sites:** Display frequently visited websites.
-- **Management:** Display information about installed extensions.
-- **Storage:** Save preferences and locally generated data.
-- **Alarms:** Schedule background operations where required.
-- **Idle:** Determine whether the browser is active or idle for activity analytics.
-- **System Memory:** Access system memory information for resource-aware functionality, where implemented.
-- **Host permissions:** Access relevant website information required for the extension's browsing analysis features.
+    .contact-card {
+      padding: 23px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow-wrap: anywhere;
+    }
 
-Permissions are not intended to authorize the collection or transmission of browsing information to external services.
+    .placeholder {
+      color: #ffd28a;
+    }
 
-## 8. Security
+    footer {
+      padding: 30px 0;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
 
-Browser Intelligence is designed to minimize unnecessary data exposure by processing browsing information locally.
+    @media (max-width: 760px) {
+      header {
+        padding-top: 40px;
+      }
 
-Users should keep their browser and extension updated to benefit from security improvements and fixes.
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
 
-## 9. Children's Privacy
+      .navigation {
+        position: static;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px 15px;
+      }
 
-Browser Intelligence is not specifically designed for children under the age of 13 and does not knowingly collect personal information from children.
+      .navigation h3 {
+        grid-column: 1 / -1;
+      }
+    }
 
-## 10. Changes to This Privacy Policy
+    @media (max-width: 430px) {
+      .navigation {
+        grid-template-columns: 1fr;
+      }
 
-This Privacy Policy may be updated when the extension's functionality, data practices, or applicable requirements change.
+      .metadata {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
 
-Any updated version will be published at the same Privacy Policy URL, with the revised effective date.
+<body>
 
-## 11. Contact
+<header>
+  <div class="container">
 
-For questions, concerns, or requests relating to this Privacy Policy, contact:
+    <div class="brand">
+      <div class="brand-icon">◎</div>
+      <span>Browser Intelligence</span>
+    </div>
 
-**Developer / Publisher:** [Your name or company name]  
-**Contact email:** [Your verified publisher contact email]
+    <div class="eyebrow">Legal &amp; Privacy</div>
 
----
+    <h1>Privacy Policy</h1>
 
-By using Browser Intelligence, users acknowledge this Privacy Policy and the extension's described data practices.
+    <p class="intro">
+      Your privacy matters. Learn how Browser Intelligence accesses,
+      processes, and protects information to provide browser analytics
+      and activity management features.
+    </p>
+
+    <div class="metadata">
+      <span>Effective date: December 20, 2026</span>
+      <span>Last updated: December 20, 2026</span>
+    </div>
+
+  </div>
+</header>
+
+<main class="container">
+
+  <div class="privacy-notice">
+    <strong>Our privacy approach</strong>
+    <p>
+      Browser Intelligence is designed with a local-first approach.
+      Browsing information is processed and stored locally within
+      your browser and is not transmitted to external servers.
+    </p>
+  </div>
+
+  <div class="layout">
+
+    <nav class="navigation">
+      <h3>On this page</h3>
+      <a href="#introduction">1. Introduction</a>
+      <a href="#information">2. Information Accessed</a>
+      <a href="#usage">3. How Information Is Used</a>
+      <a href="#storage">4. Data Storage</a>
+      <a href="#sharing">5. Data Sharing</a>
+      <a href="#retention">6. Data Retention</a>
+      <a href="#permissions">7. Permissions</a>
+      <a href="#security">8. Security</a>
+      <a href="#children">9. Children's Privacy</a>
+      <a href="#changes">10. Policy Changes</a>
+      <a href="#contact">11. Contact</a>
+    </nav>
+
+    <article>
+
+      <section id="introduction">
+        <h2>1. Introduction</h2>
+
+        <p>
+          Browser Intelligence is a browser extension designed to help
+          users understand and manage their browsing activity through
+          analytics, activity insights, tab management, and website
+          usage information.
+        </p>
+
+        <p>
+          Your privacy is important to us. Browser Intelligence is
+          designed with a local-first approach. Browsing information
+          is processed and stored locally within your browser and is
+          not transmitted to external servers.
+        </p>
+
+        <p>
+          This Privacy Policy explains what information the extension
+          accesses, how that information is used, and how users can
+          manage it.
+        </p>
+      </section>
+
+      <section id="information">
+        <h2>2. Information the Extension Accesses</h2>
+
+        <p>
+          To provide its functionality, Browser Intelligence may
+          access the following information, depending on the features
+          being used:
+        </p>
+
+        <ul>
+          <li><strong>Browsing history:</strong> To display recent browsing activity and generate browsing insights.</li>
+          <li><strong>Open tabs:</strong> To identify currently open tabs and support tab management.</li>
+          <li><strong>Frequently visited websites:</strong> To display commonly visited websites and browsing patterns.</li>
+          <li><strong>Website activity:</strong> To provide insights into website usage and browsing activity.</li>
+          <li><strong>Installed extensions:</strong> To display information about installed browser extensions and provide extension-related insights.</li>
+          <li><strong>Browser activity and idle state:</strong> To distinguish active browsing periods from idle periods where required for activity analytics.</li>
+          <li><strong>Browser storage:</strong> To save user preferences, settings, and locally generated analytics.</li>
+          <li><strong>System memory information:</strong> Where used, to support resource-aware functionality within the extension.</li>
+        </ul>
+
+        <p>
+          The extension accesses this information only to provide
+          its stated features.
+        </p>
+      </section>
+
+      <section id="usage">
+        <h2>3. How Information Is Used</h2>
+
+        <p>
+          Information accessed by Browser Intelligence is used to:
+        </p>
+
+        <ul>
+          <li>Present browsing activity and usage analytics.</li>
+          <li>Display recent browsing history.</li>
+          <li>Identify frequently visited websites.</li>
+          <li>Provide insights into website activity.</li>
+          <li>Display and help manage open browser tabs.</li>
+          <li>Present information about installed browser extensions.</li>
+          <li>Store user preferences and locally generated analytics.</li>
+          <li>Support the extension's background operations and functionality.</li>
+        </ul>
+
+        <p>
+          Browser Intelligence does not use browsing information
+          for advertising, behavioral advertising, or selling user data.
+        </p>
+      </section>
+
+      <section id="storage">
+        <h2>4. Data Storage and Processing</h2>
+
+        <p>
+          Browser Intelligence is designed to process browsing
+          information locally within the user's browser.
+        </p>
+
+        <p>
+          Browsing history, tab information, website activity, and
+          analytics generated by the extension are stored locally
+          using browser-provided storage mechanisms where applicable.
+        </p>
+
+        <p>
+          <strong>
+            Browser Intelligence does not transmit browsing history,
+            browsing activity, or locally generated analytics to
+            external servers.
+          </strong>
+        </p>
+
+        <p>
+          The extension does not operate a remote account system
+          for collecting users' browsing information.
+        </p>
+      </section>
+
+      <section id="sharing">
+        <h2>5. Data Sharing and Disclosure</h2>
+
+        <p>
+          Browser Intelligence does not sell, rent, or share users'
+          browsing information with third parties.
+        </p>
+
+        <p>
+          Information accessed by the extension is not provided to
+          advertisers, data brokers, or external analytics services.
+        </p>
+
+        <p>
+          The extension does not transmit users' browsing activity
+          to external servers.
+        </p>
+      </section>
+
+      <section id="retention">
+        <h2>6. Data Retention and Deletion</h2>
+
+        <p>
+          Information stored by Browser Intelligence remains within
+          the user's browser.
+        </p>
+
+        <p>
+          Users can remove locally stored extension data by using
+          any data-clearing functionality provided by the extension
+          or by removing the extension and clearing its associated
+          browser data through Chrome's settings.
+        </p>
+
+        <p>
+          Browsing history maintained by Chrome itself is governed
+          separately by Chrome's own history and data-management settings.
+        </p>
+      </section>
+
+      <section id="permissions">
+        <h2>7. Permissions</h2>
+
+        <p>
+          Browser Intelligence requests browser permissions only
+          where needed to provide its functionality.
+        </p>
+
+        <p>These may include:</p>
+
+        <ul>
+          <li><strong>History:</strong> Access browsing history for activity insights.</li>
+          <li><strong>Tabs:</strong> Access open-tab information for tab management and analytics.</li>
+          <li><strong>Top Sites:</strong> Display frequently visited websites.</li>
+          <li><strong>Management:</strong> Display information about installed extensions.</li>
+          <li><strong>Storage:</strong> Save preferences and locally generated data.</li>
+          <li><strong>Alarms:</strong> Schedule background operations where required.</li>
+          <li><strong>Idle:</strong> Determine whether the browser is active or idle for activity analytics.</li>
+          <li><strong>System Memory:</strong> Access system memory information for resource-aware functionality, where implemented.</li>
+          <li><strong>Host permissions:</strong> Access relevant website information required for the extension's browsing analysis features.</li>
+        </ul>
+
+        <p>
+          Permissions are not intended to authorize the collection
+          or transmission of browsing information to external services.
+        </p>
+      </section>
+
+      <section id="security">
+        <h2>8. Security</h2>
+
+        <p>
+          Browser Intelligence is designed to minimize unnecessary
+          data exposure by processing browsing information locally.
+        </p>
+
+        <p>
+          Users should keep their browser and extension updated to
+          benefit from security improvements and fixes.
+        </p>
+      </section>
+
+      <section id="children">
+        <h2>9. Children's Privacy</h2>
+
+        <p>
+          Browser Intelligence is not specifically designed for
+          children under the age of 13 and does not knowingly collect
+          personal information from children.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>10. Changes to This Privacy Policy</h2>
+
+        <p>
+          This Privacy Policy may be updated when the extension's
+          functionality, data practices, or applicable requirements
+          change.
+        </p>
+
+        <p>
+          Any updated version will be published at the same Privacy
+          Policy URL, with the revised effective date.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>11. Contact</h2>
+
+        <div class="contact-card">
+          <p>
+            For questions, concerns, or requests relating to this
+            Privacy Policy, contact:
+          </p>
+
+          <p>
+            <strong>Developer / Publisher:</strong>
+            <span class="placeholder">[Your name or company name]</span>
+          </p>
+
+          <p>
+            <strong>Contact email:</strong>
+            <span class="placeholder">[Your verified publisher contact email]</span>
+          </p>
+        </div>
+      </section>
+
+      <p>
+        By using Browser Intelligence, users acknowledge this Privacy
+        Policy and the extension's described data practices.
+      </p>
+
+    </article>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    © 2026 Browser Intelligence. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
